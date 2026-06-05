@@ -5,6 +5,7 @@ from qiskit_aer import Aer
 from qkd_gen import qkd_generation
 import threading
 from http.server import BaseHTTPRequestHandler, HTTPServer
+print(dir(socket))
 
 # ---------------- QKD KEY GENERATION ----------------
 key_gen = qkd_generation(16)

@@ -23,9 +23,9 @@ bmp180 = BMP180(i2c)
 # ────────────────────────────────────────
 # CONFIG
 # ────────────────────────────────────────
-SSID = "bps_wifi"
-PASSWORD = "sagabps@235"
-SERVER_IP = "192.168.1.12"
+SSID = "Vijay"
+PASSWORD = "vijay8955"
+SERVER_IP = "10.43.160.93"
 PORT = 5000
 
 # I2C pins – adjust if your wiring is different (GPIO2 & GPIO15 are common defaults)
@@ -40,8 +40,7 @@ PORT = 5000
 # ────────────────────────────────────────
 # Simulated long QKD key (in real QKD you'd get fresh bits from quantum source)
 # Shared QKD key (must match server)
-qkd_key =   [1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 0]
-
+qkd_key =  [0, 0, 0, 1, 1, 1, 1, 0, 0, 1, 1, 1, 0, 0, 1, 0]
 print("QKD key:", qkd_key)
 # print("Generated simulated QKD key (first 32 bits):", qkd_key[:32])
 
